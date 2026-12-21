@@ -1,0 +1,7 @@
+route,direction,stop,departure
+7,E,Library,23:50:00
+7,E,Library,23:55:00
+7,E,Library,24:10:00
+8,E,Library,23:50:00
+8,E,Library,24:00:00
+8,E,Library,24:10:00
